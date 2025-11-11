@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hobby_list_user,access_hobby_list_user,model_hobby_list,base.group_user,1,1,1,1

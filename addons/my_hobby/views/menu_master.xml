@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Top menu -->
+    <menuitem id="menu_my_hobby_root" name="My Hobby" sequence="10"/>
+
+    <!-- Child menu - Daftar Hobi -->
+    <menuitem id="menu_hobby_list" name="Daftar Hobi" parent="menu_my_hobby_root" action="action_hobby_list" sequence="10"/>
+
+</odoo>
